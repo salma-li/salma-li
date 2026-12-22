@@ -41,9 +41,7 @@ I love learning new technologies, solving programming problems, and turning crea
 ### 🤝 Connect With Me
 
 <p align="left">
-  <a href="www.linkedin.com/in/
-salma-ali-118820389
-" target="_blank">
+  <a href="www.linkedin.com/in/salma-ali-118820389" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/salma-li" target="_blank">
